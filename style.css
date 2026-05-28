@@ -1,0 +1,62 @@
+body {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: center;
+    height: 100vh;
+    margin: 10;
+}
+
+h1 {
+    color: #89b4fa;
+}
+/* 1. The Container that holds both buttons */
+.btn-group {
+    display: flex;
+    gap: 16px;            /* Adds a clean gap between the two buttons */
+    justify-content: center; /* Centers both buttons on the screen */
+    align-items: center;
+    margin-top: 24px;     /* Pushes the group away from content above */
+    flex-wrap: wrap;      /* Stack them vertically automatically on small phone screens */
+}
+
+/* 2. Base styles shared by BOTH buttons */
+.my-btn {
+    padding: 12px 24px;        
+    font-size: 16px;           
+    font-weight: bold;
+    border-radius: 8px;        
+    cursor: pointer;           
+    transition: all 0.3s ease; 
+    min-width: 160px;     /* Ensures both buttons are roughly the same width */
+}
+
+/* 3. YOUR ORIGINAL BUTTON (Primary CTA) */
+.primary-btn {
+    background-color: #a6e3a1; 
+    color: #11111b;            
+    border: none;              
+}
+
+.primary-btn:hover {
+    background-color: #94e2d5; 
+    transform: scale(1.05);    
+    box-shadow: 0 4px 20px rgba(148, 226, 213, 0.4); 
+}
+
+/* 4. THE NEW "ABOUT ME" BUTTON (Secondary CTA) */
+.secondary-btn {
+    background-color:#a6e3a1;
+    color: #11111b;            /* Text color matches your primary green theme */
+    border:none; /* Gives it a clean outline look */
+}
+
+.secondary-btn:hover {
+    background-color: rgba(166, 227, 161, 0.1); /* Subtle green background tint on hover */
+    color: #94e2d5;
+    border-color: #94e2d5;
+    transform: scale(1.05);    
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Om</title>
+    <style>
+        /* Simple dark theme to match your style */
+        body {
+            background-color: #11111b;
+            color: #cdd6f4;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .about-container {
+            max-width: 650px;
+            padding: 40px;
+            text-align:left;
+            background-color: #1e1e2e;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            margin: 20px;
+        }
+
+        /* Profile Photo Styling */
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* Makes the image a perfect circle */
+            object-fit: cover;  /* Prevents the image from stretching out of shape */
+            border: 3px solid #a6e3a1; /* Your signature green color as a border */
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #a6e3a1;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #94e2d5;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        p {
+            line-height: 1.6;
+            color: #a6adc8;
+            font-size: 16px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 30px;
+            color: #11111b;
+            background-color: #a6e3a1;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.2s ease;
+        }
+
+        .back-btn:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="about-container">
+        <img src="demoimage.jpg" alt="My Profile Photo" class="profile-img">
+
+        <h1>About Om</h1>
+        <div class="subtitle">Developer & Creator</div>
+        
+        <p>
+            Hello! I'm a passionate developer focused on building clean, functional web applications. 
+            I love exploring new technologies, solving complex logical puzzles, and diving deep into creative writing when I'm away from the keyboard.
+        </p>
+
+        <a href="index.html" class="back-btn">← Back to Home</a>
+    </div>
+
+</body>
+</html>
